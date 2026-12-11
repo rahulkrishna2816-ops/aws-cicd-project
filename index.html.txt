@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS CI/CD Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>AWS CI/CD Pipeline</h1>
+        <p>Automated Website Deployment</p>
+    </header>
+
+    <main>
+        <h2>Welcome to My AWS Project!</h2>
+
+        <p>
+            This website is deployed automatically
+            using AWS CodePipeline and CodeBuild.
+        </p>
+
+        <div class="services">
+            <div>GitHub</div>
+            <div>CodePipeline</div>
+            <div>CodeBuild</div>
+            <div>Amazon S3</div>
+            <div>CloudFront</div>
+            <div>AWS WAF</div>
+        </div>
+
+        <button onclick="showMessage()">
+            Click Here
+        </button>
+
+        <p id="message"></p>
+    </main>
+
+    <footer>
+        <p>My AWS CI/CD Assignment - 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
