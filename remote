@@ -1,0 +1,62 @@
+Linux root file structure 
+
+/lib
+/bin
+/root
+/dev
+/etc ---> group /groups 
+dev 
+testing
+qa team
+devops 
+
+/usr
+/tmp
+/var
+/system 
+
+dev
+manoj - 5647 
+shana - 2345 
+
+testing 
+abhishek 
+Rahul 
+
+qa 
+othermembers 
+
+
+/inference/files
+
+ls -lrt 
+drxrwxrx  owner group  files  
+
+
+
+vi group 
+system: 
+dev: 5647,2345
+qa: abhishek,Rahul 
+testing: 
+
+:wq!
+
+ssd/ssd.conf
+systemctl restart ssd
+
+/inference/files 
+
+
+servers--> nginx-->application files
+chmod +x filename.sh
+./filename.sh
+
+realm list
+dev:5678,7839,8973,
+qa:
+testing:
+devops:
+cloud:
+
+realm list | grep "5647"
