@@ -1,0 +1,15 @@
+
+version: 0.2
+
+phases:
+  build:
+    commands:
+      - echo "Starting website build"
+      - mkdir -p dist
+      - cp index.html style.css script.js dist/
+      - echo "Website build completed"
+
+artifacts:
+  base-directory: dist
+  files:
+    - '**/*'
