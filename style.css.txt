@@ -1,46 +1,25 @@
 
 body {
-    font-family: Arial, sans-serif;
     margin: 0;
+    font-family: Arial, sans-serif;
     text-align: center;
-    background-color: #f1f5f9;
+    background: #eef4ff;
 }
 
 header {
-    background-color: #232f3e;
+    background: #123c69;
     color: white;
-    padding: 30px;
+    padding: 40px;
 }
 
-main {
-    padding: 50px 20px;
-}
-
-.services {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 15px;
-    margin: 30px;
-}
-
-.services div {
-    background-color: white;
-    padding: 20px;
-    border-radius: 8px;
-    box-shadow: 0 2px 5px #ccc;
+section {
+    padding: 60px 20px;
 }
 
 button {
-    background-color: #ff9900;
+    background: #ff9900;
     padding: 12px 25px;
     border: none;
-    cursor: pointer;
     border-radius: 5px;
-}
-
-footer {
-    background-color: #232f3e;
-    color: white;
-    padding: 15px;
+    cursor: pointer;
 }
