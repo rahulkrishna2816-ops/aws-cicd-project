@@ -1,24 +1,40 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AWS CI/CD Project</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AWS CI/CD + CloudFront + WAF</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .box {
+      background: #1e293b;
+      padding: 40px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+    }
+    .badge {
+      background: #0284c7;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 14px;
+    }
+  </style>
 </head>
 <body>
-
-    <div class="container">
-        <h1>Welcome to My AWS CI/CD Project!</h1>
-
-        <p>This website is deployed using AWS CodePipeline.</p>
-
-        <button onclick="showMessage()">Click Me</button>
-
-        <p id="message"></p>
-    </div>
-
-    <script src="script.js"></script>
+  <div class="box">
+    <span class="badge">Build Version 1.0</span>
+    <h1>AWS CI/CD Pipeline Live</h1>
+    <p>GitHub &rarr; CodePipeline &rarr; CodeBuild &rarr; S3 &rarr; CloudFront &rarr; WAF</p>
+  </div>
 </body>
 </html>
