@@ -1,5 +1,5 @@
 
 function showMessage() {
     document.getElementById("message").innerHTML =
-        "Website successfully deployed using AWS CI/CD!";
+        "Congratulations! Your website is working successfully!";
 }
