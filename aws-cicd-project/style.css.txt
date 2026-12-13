@@ -1,23 +1,27 @@
 
 body {
-    margin: 0;
     font-family: Arial, sans-serif;
+    background-color: #eaf2f8;
     text-align: center;
-    background: #eef4ff;
+    margin: 0;
+    padding: 0;
 }
 
-header {
-    background: #123c69;
-    color: white;
-    padding: 40px;
+.container {
+    margin-top: 150px;
 }
 
-section {
-    padding: 60px 20px;
+h1 {
+    color: #1f618d;
+}
+
+p {
+    font-size: 18px;
 }
 
 button {
-    background: #ff9900;
+    background-color: #007bff;
+    color: white;
     padding: 12px 25px;
     border: none;
     border-radius: 5px;
