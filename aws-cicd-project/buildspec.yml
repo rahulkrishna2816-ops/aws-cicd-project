@@ -1,0 +1,23 @@
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      nodejs: 20
+    commands:
+      - echo "Installing dependencies..."
+      - if [ -f package.json ]; then npm install; fi
+  build:
+    commands:
+      - echo "Building the web application..."
+      - if [ -f package.json ]; then npm run build; fi
+  post_build:
+    commands:
+      - echo "Packaging deployment artifacts..."
+      - mkdir -p build_output
+      - if [ -d build ]; then cp -r build/* build_output/; elif [ -d dist ]; then cp -r dist/* build_output/; else cp index.html build_output/; fi
+
+artifacts:
+  base-directory: build_output
+  files:
+    - '**/*'
