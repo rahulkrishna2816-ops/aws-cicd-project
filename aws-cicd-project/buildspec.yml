@@ -3,19 +3,19 @@ version: 0.2
 phases:
   install:
     runtime-versions:
-      nodejs: 20
+      nodejs: 22
     commands:
       - echo "Installing dependencies..."
-      - if [ -f package.json ]; then npm ci || npm install; fi
+      - npm install
   build:
     commands:
-      - echo "Building application..."
-      - mkdir -p dist
-      - if [ -f package.json ]; then npm run build; else cp -r index.html dist/; fi
+      - echo "Building web application..."
+      - npm run build
   post_build:
     commands:
-      - echo "Invalidating CloudFront cache..."
-      - aws cloudfront create-invalidation --distribution-id $CLOUDFRONT_DIST_ID --paths "/*"
+      - echo "Syncing build output to S3 and invalidating CloudFront cache..."
+      - aws s3 sync dist/ s3://$S3_BUCKET --delete
+      - aws cloudfront create-invalidation --distribution-id $CLOUDFRONT_DISTRIBUTION_ID --paths "/*"
 
 artifacts:
   base-directory: dist
